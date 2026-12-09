@@ -9,6 +9,12 @@ button.addEventListener("click", function(){
     }
     const li = document.createElement("li");
     li.textContent = text;
+    const delBtn = document.createElement("button");
+    delBtn.textContent = "❌";
+    li.appendChild(delBtn);
+    delBtn.addEventListener("click", function(){
+        li.remove();
+    });
     list.appendChild(li);
     input.value = "";
 });
